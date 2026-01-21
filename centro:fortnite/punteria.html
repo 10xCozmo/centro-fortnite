@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Puntería | Fortnite Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #030005;
+            --accent-purple: #9d50bb;
+            --neon-purple: #6e48aa;
+            --glass: rgba(255, 255, 255, 0.07);
+            --glass-border: rgba(255, 255, 255, 0.18);
+            --nav-height: 85px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            background-image: linear-gradient(rgba(138, 43, 226, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(138, 43, 226, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: var(--nav-height);
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(25px);
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 50px;
+            z-index: 1001;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #fff, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+        }
+
+        .btn-back {
+            background: linear-gradient(135deg, var(--accent-purple), var(--neon-purple));
+            border: 1px solid var(--glass-border);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hero {
+            padding: 160px 5% 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to bottom, #fff, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .grid-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px 50px 100px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .glass-card {
+            flex: 1;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 25px;
+            padding: 45px 25px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .icon-box {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .glass-card i {
+            font-size: 2.8rem;
+            background: linear-gradient(45deg, #fff, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card h3 {
+            font-size: 1.25rem;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            text-transform: uppercase;
+        }
+
+        .glass-card p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <nav><a href="index.html" class="logo">Centro Fortnite</a><a href="index.html" class="btn-back"><i
+                class="fas fa-home"></i> VOLVER</a></nav>
+    <header class="hero">
+        <h1>Entrenamiento de Puntería</h1>
+    </header>
+    <div class="grid-container">
+        <div class="glass-card">
+            <div class="icon-box"><i class="fas fa-crosshairs"></i></div>
+            <h3>Rastreo</h3>
+            <p>Suaviza el movimiento al seguir enemigos volando. No tenses la mano al apuntar.</p>
+        </div>
+        <div class="glass-card">
+            <div class="icon-box"><i class="fas fa-mouse-pointer"></i></div>
+            <h3>Tiros Rápidos</h3>
+            <p>Practica el timing con escopetas en creativo. Apunta a la cabeza para máximo daño.</p>
+        </div>
+        <div class="glass-card">
+            <div class="icon-box"><i class="fas fa-bullseye"></i></div>
+            <h3>Control de Apuntado</h3>
+            <p>Dispara en ráfagas cortas para mayor precisión. Agáchate para reducir la dispersión de balas.</p>
+        </div>
+    </div>
+</body>
+
+</html>

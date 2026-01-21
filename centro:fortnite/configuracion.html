@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración | Centro Fortnite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #030005;
+            --accent-purple: #9d50bb;
+            --neon-purple: #6e48aa;
+            --glass: rgba(255, 255, 255, 0.07);
+            --glass-border: rgba(255, 255, 255, 0.18);
+            --nav-height: 85px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            background-image: linear-gradient(rgba(138, 43, 226, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(138, 43, 226, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: var(--nav-height);
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(25px);
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 50px;
+            z-index: 1001;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #fff, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+        }
+
+        .btn-back {
+            background: linear-gradient(135deg, var(--accent-purple), var(--neon-purple));
+            border: 1px solid var(--glass-border);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.4s;
+        }
+
+        .btn-back:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(157, 80, 187, 0.4);
+        }
+
+        .hero {
+            padding: 160px 5% 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to bottom, #fff, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .grid-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px 50px 100px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .glass-card {
+            flex: 1;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 25px;
+            padding: 45px 25px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: 0.4s;
+        }
+
+        .icon-box {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .glass-card i {
+            font-size: 2.8rem;
+            background: linear-gradient(45deg, #fff, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card h3 {
+            font-size: 1.25rem;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            text-transform: uppercase;
+        }
+
+        .glass-card p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <nav><a href="index.html" class="logo">Centro Fortnite</a><a href="index.html" class="btn-back"><i
+                class="fas fa-home"></i> VOLVER</a></nav>
+    <header class="hero">
+        <h1>Ajustes Técnicos</h1>
+    </header>
+    <div class="grid-container">
+        <div class="glass-card">
+            <div class="icon-box"><i class="fas fa-tachometer-alt"></i></div>
+            <h3>Gráficos</h3>
+            <p>Activa el Modo Rendimiento para mas FPS. Baja las sombras y texturas para ver mejor a los enemigos.</p>
+        </div>
+        <div class="glass-card">
+            <div class="icon-box"><i class="fas fa-keyboard"></i></div>
+            <h3>Atajos de Teclado</h3>
+            <p>Configura la construcción en teclas cercanas a WASD. Usa el ratón para editar si te es cómodo.</p>
+        </div>
+        <div class="glass-card">
+            <div class="icon-box"><i class="fas fa-tv"></i></div>
+            <h3>Latencia de Entrada</h3>
+            <p>Usa pantalla completa exclusiva. Desactiva la aceleración del ratón en Windows.</p>
+        </div>
+    </div>
+</body>
+
+</html>
